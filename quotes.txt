@@ -29,6 +29,13 @@
 # All other copies of this content are OBSOLETE. Do not edit them.
 ################################################################
 
+================================================================ 2026-09-03
+
+Use it up, wear it out, 
+make it do, or do without.
+
+  -- Frequently shared by Boyd K. Packer
+
 ================================================================ 2026-09-02
 
 I say, beware of all enterprises that require new clothes,
@@ -42,7 +49,7 @@ and not rather a new wearer of clothes
 You burn the toast.  I'll scrape it.
   -- W. Edwards Deming
 
-================================================================
+================================================================ 2026-05
 
 A fool with a tool
 is still a fool
@@ -1066,13 +1073,6 @@ When those who benefit are not those who do the work,
 then the technology is likely to fail or, at least, be subverted.
 
   -- Grudin's Law
-
-================================================================
-
-Use it up, wear it out, 
-make it do, or do without.
-
-  -- Boyd K. Packer
 
 ================================================================
 
