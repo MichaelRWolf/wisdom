@@ -3121,7 +3121,7 @@ I want Perl 6 to be the community's rewrite of Perl and of the community.
 
 The great thing about multitasking is that several things can go wrong at once.
 
-  -- 
+  -- Andrew B. Sweger
 
 ================
 
