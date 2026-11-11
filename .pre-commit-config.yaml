@@ -28,7 +28,7 @@ repos:
       - id: fix-ligatures
         types: [markdown]
       - id: fix-smartquotes
-        types: [markdown]
+        types_or: [markdown, plain-text]
       - id: fix-unicode-dashes
         types: [markdown]
 
