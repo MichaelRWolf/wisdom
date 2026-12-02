@@ -30,6 +30,19 @@
 ################################################################
 
 
+================================================================ 2026-12-01
+
+"A map is not the territory it represents, but, if correct,
+it has a similar structure to the territory, which
+  -- Alfred Korzybski
+  -- Science and Sanity (1933); first presented 1931
+
+================================================================ 2026-12-01
+
+The map is not the thing mapped.
+  -- E. T. Bell, Numerology (1933), p. 138
+  -- As cited in [[https://en.wikipedia.org/wiki/Map%E2%80%93territory_relation][Wikipedia: Map-territory relation]]
+
 ================================================================ 2026-11-12
 
 Wiio's Law:
